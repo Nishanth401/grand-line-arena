@@ -1,0 +1,10 @@
+UnityProject/Library/
+UnityProject/Temp/
+UnityProject/Obj/
+UnityProject/Logs/
+UnityProject/UserSettings/
+Build/
+*.log
+*.blend1
+.vs/
+blender presets/

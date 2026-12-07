@@ -1,0 +1,1 @@
+PASS: sampled 25 frames; both helper feet track deform ankles within 2.5cm; stride exceeds 0.8m; loop endpoint within 1cm.

@@ -1,0 +1,98 @@
+[
+  {
+    "character": "Luffy",
+    "clip": "Idle",
+    "frames": 60,
+    "source": "authored in Blender"
+  },
+  {
+    "character": "Luffy",
+    "clip": "Run",
+    "frames": 25,
+    "source": "authored in Blender"
+  },
+  {
+    "character": "Luffy",
+    "clip": "Punch",
+    "frames": 18,
+    "source": "authored in Blender"
+  },
+  {
+    "character": "Luffy",
+    "clip": "Heavy",
+    "frames": 36,
+    "source": "authored in Blender"
+  },
+  {
+    "character": "Luffy",
+    "clip": "Gatling",
+    "frames": 69,
+    "source": "retargeted supplied PunchingPunching.fbx"
+  },
+  {
+    "character": "Luffy",
+    "clip": "Guard",
+    "frames": 30,
+    "source": "authored in Blender"
+  },
+  {
+    "character": "Luffy",
+    "clip": "Hit",
+    "frames": 20,
+    "source": "authored in Blender"
+  },
+  {
+    "character": "Luffy",
+    "clip": "Down",
+    "frames": 45,
+    "source": "authored in Blender"
+  },
+  {
+    "character": "Kaido",
+    "clip": "Idle",
+    "frames": 60,
+    "source": "authored in Blender"
+  },
+  {
+    "character": "Kaido",
+    "clip": "Run",
+    "frames": 25,
+    "source": "authored in Blender"
+  },
+  {
+    "character": "Kaido",
+    "clip": "Punch",
+    "frames": 18,
+    "source": "authored in Blender"
+  },
+  {
+    "character": "Kaido",
+    "clip": "Heavy",
+    "frames": 36,
+    "source": "authored in Blender"
+  },
+  {
+    "character": "Kaido",
+    "clip": "Gatling",
+    "frames": 69,
+    "source": "retargeted supplied PunchingPunching.fbx"
+  },
+  {
+    "character": "Kaido",
+    "clip": "Guard",
+    "frames": 30,
+    "source": "authored in Blender"
+  },
+  {
+    "character": "Kaido",
+    "clip": "Hit",
+    "frames": 20,
+    "source": "authored in Blender"
+  },
+  {
+    "character": "Kaido",
+    "clip": "Down",
+    "frames": 45,
+    "source": "authored in Blender"
+  }
+]

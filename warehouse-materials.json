@@ -1,0 +1,262 @@
+[
+  {
+    "material": "briques-ss-fenetre",
+    "textures": [
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S.jpg",
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S_NRML.png",
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S_SPEC.png",
+      "mur-ss-fenetres"
+    ]
+  },
+  {
+    "material": "briques-sur-fenetre",
+    "textures": [
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S.jpg",
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S_NRML.png",
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S_SPEC.png",
+      "mur-sur-fenetres"
+    ]
+  },
+  {
+    "material": "cable",
+    "textures": [
+      "cable-droite"
+    ]
+  },
+  {
+    "material": "cable.001",
+    "textures": []
+  },
+  {
+    "material": "chaise",
+    "textures": []
+  },
+  {
+    "material": "colonne-beton",
+    "textures": [
+      "PlasterLeaking0050_1_S.jpg",
+      "PlasterLeaking0050_1_S_SPEC.png",
+      "PlasterLeaking0050_1_S_NRML.png",
+      "colonnes-droites"
+    ]
+  },
+  {
+    "material": "colonne-beton.001",
+    "textures": [
+      "PlasterLeaking0050_1_S.jpg",
+      "PlasterLeaking0050_1_S_SPEC.png",
+      "PlasterLeaking0050_1_S_NRML.png",
+      "colonnes-gauches"
+    ]
+  },
+  {
+    "material": "DM_Watch_Your_Step_graffiti",
+    "textures": [
+      "DM_Watch_Your_Step_graffiti.png"
+    ]
+  },
+  {
+    "material": "dust",
+    "textures": []
+  },
+  {
+    "material": "fenetre.002",
+    "textures": [
+      "TexturesCom_WindowsBacklit0019_15_M.jpg",
+      "TexturesCom_WindowsBacklit0019_15_M_spec.png"
+    ]
+  },
+  {
+    "material": "fenetre.004",
+    "textures": [
+      "TexturesCom_WindowsBacklit0019_12_M.jpg",
+      "TexturesCom_WindowsBacklit0019_12_M_SPEC.png"
+    ]
+  },
+  {
+    "material": "fenetre.005",
+    "textures": [
+      "TexturesCom_WindowsBacklit0019_14_M.jpg",
+      "TexturesCom_WindowsBacklit0019_14_M_SPEC.png"
+    ]
+  },
+  {
+    "material": "fenetre.006",
+    "textures": [
+      "TexturesCom_WindowsBacklit0019_13_M.jpg",
+      "TexturesCom_WindowsBacklit0019_13_M_SPEC.png"
+    ]
+  },
+  {
+    "material": "gravas",
+    "textures": [
+      "RockSharp0024_1_S.jpg"
+    ]
+  },
+  {
+    "material": "lampe",
+    "textures": []
+  },
+  {
+    "material": "lampe-interieure",
+    "textures": []
+  },
+  {
+    "material": "Material",
+    "textures": []
+  },
+  {
+    "material": "mur-arriere",
+    "textures": [
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S.jpg",
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S_NRML.png",
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S_SPEC.png",
+      "mur-arriere"
+    ]
+  },
+  {
+    "material": "mur-droite",
+    "textures": [
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S.jpg",
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S_NRML.png",
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S_SPEC.png",
+      "mur-droite"
+    ]
+  },
+  {
+    "material": "mur-fond",
+    "textures": [
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S.jpg",
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S_NRML.png",
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S_SPEC.png",
+      "mur-fond"
+    ]
+  },
+  {
+    "material": "mur-gauche",
+    "textures": [
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S.jpg",
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S_NRML.png",
+      "TexturesCom_BrickSmallDirty0174_1_seamless_S_SPEC.png",
+      "mur-gauche"
+    ]
+  },
+  {
+    "material": "palette",
+    "textures": [
+      "TexturesCom_WoodRough0106_1_seamless_S.jpg",
+      "palette"
+    ]
+  },
+  {
+    "material": "palette.001",
+    "textures": [
+      "TexturesCom_WoodRough0106_1_seamless_S.jpg",
+      "planche"
+    ]
+  },
+  {
+    "material": "pandagun_1280",
+    "textures": [
+      "pandagun_1280.png",
+      "panda-gun"
+    ]
+  },
+  {
+    "material": "poutre-toit.000",
+    "textures": [
+      "ConcreteBare0321_1_S.jpg",
+      "ConcreteBare0321_1_S_SPEC.png",
+      "ConcreteBare0321_1_S_NRML.png",
+      "poutre-seule"
+    ]
+  },
+  {
+    "material": "poutre-toit.001",
+    "textures": [
+      "ConcreteBare0321_1_S.jpg",
+      "ConcreteBare0321_1_S_SPEC.png",
+      "ConcreteBare0321_1_S_NRML.png",
+      "poutres-main"
+    ]
+  },
+  {
+    "material": "poutre-toit.002",
+    "textures": [
+      "ConcreteBare0321_1_S.jpg",
+      "ConcreteBare0321_1_S_SPEC.png",
+      "ConcreteBare0321_1_S_NRML.png",
+      "poutre-toit-droite"
+    ]
+  },
+  {
+    "material": "poutre-toit.003",
+    "textures": [
+      "ConcreteBare0321_1_S.jpg",
+      "ConcreteBare0321_1_S_SPEC.png",
+      "ConcreteBare0321_1_S_NRML.png",
+      "poutre-toit-gauche"
+    ]
+  },
+  {
+    "material": "sol",
+    "textures": [
+      "TexturesCom_ConcreteFloors0062_1_seamless_S_NRML.png",
+      "TexturesCom_ConcreteFloors0062_1_seamless_S.jpg",
+      "TexturesCom_ConcreteFloors0062_1_seamless_S_SPEC.png",
+      "rail-mask.png",
+      "TexturesCom_Rails0026_1_S.jpg",
+      "sol-broken-mask.png",
+      "TexturesCom_ConcreteFloorsDamaged0040_1_M.jpg",
+      "TexturesCom_ConcreteFloorsDamaged0040_1_M_NRML.png",
+      "TexturesCom_ConcreteFloorsDamaged0040_1_M_SPEC.png",
+      "sol-bake"
+    ]
+  },
+  {
+    "material": "TexturesCom_CardboardPlain0019_2_alphamasked_S",
+    "textures": [
+      "TexturesCom_CardboardPlain0019_2_alphamasked_S.png"
+    ]
+  },
+  {
+    "material": "TexturesCom_CardboardPlain0022_2_alphamasked_S",
+    "textures": [
+      "TexturesCom_CardboardPlain0022_2_alphamasked_S.png"
+    ]
+  },
+  {
+    "material": "TexturesCom_CardboardPlain0026_2_alphamasked_S",
+    "textures": [
+      "TexturesCom_CardboardPlain0026_2_alphamasked_S.png"
+    ]
+  },
+  {
+    "material": "TexturesCom_DoorsRollup0044_M",
+    "textures": [
+      "TexturesCom_DoorsRollup0044_M.jpg",
+      "porte-metal"
+    ]
+  },
+  {
+    "material": "TexturesCom_DoorsWoodBarn0017_M",
+    "textures": [
+      "TexturesCom_DoorsWoodBarn0017_M.jpg",
+      "porte-bois"
+    ]
+  },
+  {
+    "material": "toiture-tole",
+    "textures": [
+      "TexturesCom_MetalScratches0090_1_M.jpg",
+      "toiture-tole-droite"
+    ]
+  },
+  {
+    "material": "toiture-tole.001",
+    "textures": [
+      "TexturesCom_MetalScratches0090_1_M.jpg",
+      "toiture-tole-gauche"
+    ]
+  }
+]

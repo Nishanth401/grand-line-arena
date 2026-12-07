@@ -1,0 +1,23 @@
+PASS
+Player attack starts
+No damage during strike windup
+Timed contact deals damage
+One hit per attack
+Out of range attack misses
+Gatling starts four preset contacts
+First Gatling strike connects at animation contact
+Second Gatling strike connects separately
+Dodge blocks incoming damage
+Guard receives 22 percent damage
+Guard spends stamina
+Dodge requires stamina
+Dodge grants invulnerability
+Culverin requires 25 Haki
+Culverin spends Haki
+Finisher spends full Haki
+Overlapping fighters keep a valid attack direction
+Overlapping fighters separate
+Victory state
+Rematch resets encounter
+Defeat state
+Timeout state

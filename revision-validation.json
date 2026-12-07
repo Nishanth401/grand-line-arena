@@ -1,0 +1,467 @@
+{
+  "locomotion": [
+    {
+      "frame": 1,
+      "minZ": -0.010674895718693733,
+      "feet": {
+        "L": {
+          "ankle": [
+            0.24038343131542206,
+            -0.4721159338951111,
+            0.1352633237838745
+          ],
+          "helperGap": 6.004576322598607e-06
+        },
+        "R": {
+          "ankle": [
+            -0.2389928102493286,
+            0.4890844225883484,
+            0.14575032889842987
+          ],
+          "helperGap": 1.2040470196614123e-06
+        }
+      }
+    },
+    {
+      "frame": 4,
+      "minZ": -0.008551958948373795,
+      "feet": {
+        "L": {
+          "ankle": [
+            0.2401111125946045,
+            -0.2296835333108902,
+            0.1373872011899948
+          ],
+          "helperGap": 5.323866051045086e-06
+        },
+        "R": {
+          "ankle": [
+            -0.23876377940177917,
+            0.3408406674861908,
+            0.30229684710502625
+          ],
+          "helperGap": 1.057142609389898e-06
+        }
+      }
+    },
+    {
+      "frame": 7,
+      "minZ": -0.0054483129642903805,
+      "feet": {
+        "L": {
+          "ankle": [
+            0.23971208930015564,
+            0.01121978834271431,
+            0.14049114286899567
+          ],
+          "helperGap": 3.4499840092589366e-06
+        },
+        "R": {
+          "ankle": [
+            -0.23916608095169067,
+            0.011783195659518242,
+            0.36349281668663025
+          ],
+          "helperGap": 8.955784023861175e-07
+        }
+      }
+    },
+    {
+      "frame": 10,
+      "minZ": -0.002426512073725462,
+      "feet": {
+        "L": {
+          "ankle": [
+            0.23931516706943512,
+            0.2510216534137726,
+            0.14351211488246918
+          ],
+          "helperGap": 2.648469193625204e-06
+        },
+        "R": {
+          "ankle": [
+            -0.2402481585741043,
+            -0.3193873465061188,
+            0.29208168387413025
+          ],
+          "helperGap": 6.697238997889826e-07
+        }
+      }
+    },
+    {
+      "frame": 13,
+      "minZ": -0.010674780234694481,
+      "feet": {
+        "L": {
+          "ankle": [
+            0.23899124562740326,
+            0.48907992243766785,
+            0.14575208723545074
+          ],
+          "helperGap": 2.722389542880977e-06
+        },
+        "R": {
+          "ankle": [
+            -0.24038487672805786,
+            -0.4721181392669678,
+            0.13526201248168945
+          ],
+          "helperGap": 3.7608830523860343e-07
+        }
+      }
+    },
+    {
+      "frame": 16,
+      "minZ": -0.008547824807465076,
+      "feet": {
+        "L": {
+          "ankle": [
+            0.23876036703586578,
+            0.3408348262310028,
+            0.3022940456867218
+          ],
+          "helperGap": 4.228990501181307e-06
+        },
+        "R": {
+          "ankle": [
+            -0.24011293053627014,
+            -0.2296827733516693,
+            0.1373884230852127
+          ],
+          "helperGap": 5.088261091400347e-07
+        }
+      }
+    },
+    {
+      "frame": 19,
+      "minZ": -0.0054426006972789764,
+      "feet": {
+        "L": {
+          "ankle": [
+            0.239162415266037,
+            0.011781807988882065,
+            0.36349043250083923
+          ],
+          "helperGap": 2.7887076295112574e-06
+        },
+        "R": {
+          "ankle": [
+            -0.23971417546272278,
+            0.01122341025620699,
+            0.1404934674501419
+          ],
+          "helperGap": 6.071908928412471e-07
+        }
+      }
+    },
+    {
+      "frame": 22,
+      "minZ": -0.002421639859676361,
+      "feet": {
+        "L": {
+          "ankle": [
+            0.24024643003940582,
+            -0.3193838596343994,
+            0.2920812666416168
+          ],
+          "helperGap": 4.890691861805372e-06
+        },
+        "R": {
+          "ankle": [
+            -0.23931732773780823,
+            0.2510267198085785,
+            0.14351457357406616
+          ],
+          "helperGap": 8.55487590694864e-07
+        }
+      }
+    },
+    {
+      "frame": 25,
+      "minZ": -0.010674895718693733,
+      "feet": {
+        "L": {
+          "ankle": [
+            0.24038343131542206,
+            -0.4721159338951111,
+            0.1352633237838745
+          ],
+          "helperGap": 6.004576322598607e-06
+        },
+        "R": {
+          "ankle": [
+            -0.2389928102493286,
+            0.4890844225883484,
+            0.14575032889842987
+          ],
+          "helperGap": 1.2040470196614123e-06
+        }
+      }
+    }
+  ],
+  "arena": [
+    {
+      "name": "Plane.002",
+      "min": [
+        -41.44215393066406,
+        14.516958236694336,
+        -5.960464477539062e-07
+      ],
+      "max": [
+        41.43991470336914,
+        19.6566162109375,
+        17.295547485351562
+      ],
+      "uv": [
+        {
+          "name": "UVMap",
+          "active": true
+        }
+      ]
+    },
+    {
+      "name": "Plane",
+      "min": [
+        -47.249454498291016,
+        -15.83487606048584,
+        0.0
+      ],
+      "max": [
+        47.30095291137695,
+        22.58474349975586,
+        0.0
+      ],
+      "uv": [
+        {
+          "name": "UVMap",
+          "active": true
+        }
+      ]
+    },
+    {
+      "name": "Cube",
+      "min": [
+        -13.74821662902832,
+        -14.672086715698242,
+        -0.11698126792907715
+      ],
+      "max": [
+        40.44953918457031,
+        -13.727912902832031,
+        4.52938175201416
+      ],
+      "uv": [
+        {
+          "name": "UVMap",
+          "active": true
+        }
+      ]
+    }
+  ],
+  "floorNodes": [
+    {
+      "name": "Texture Coordinate",
+      "type": "TEX_COORD",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Diffuse BSDF",
+      "type": "BSDF_DIFFUSE",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Glossy BSDF",
+      "type": "BSDF_GLOSSY",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Image Texture.001",
+      "type": "TEX_IMAGE",
+      "image": "TexturesCom_ConcreteFloors0062_1_seamless_S_NRML.png",
+      "uv": ""
+    },
+    {
+      "name": "Mapping",
+      "type": "MAPPING",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Image Texture",
+      "type": "TEX_IMAGE",
+      "image": "TexturesCom_ConcreteFloors0062_1_seamless_S.jpg",
+      "uv": ""
+    },
+    {
+      "name": "Image Texture.002",
+      "type": "TEX_IMAGE",
+      "image": "TexturesCom_ConcreteFloors0062_1_seamless_S_SPEC.png",
+      "uv": ""
+    },
+    {
+      "name": "Normal Map",
+      "type": "NORMAL_MAP",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "ColorRamp",
+      "type": "VALTORGB",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Mix Shader",
+      "type": "MIX_SHADER",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Image Texture.003",
+      "type": "TEX_IMAGE",
+      "image": "rail-mask.png",
+      "uv": ""
+    },
+    {
+      "name": "Mix Shader.001",
+      "type": "MIX_SHADER",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Diffuse BSDF.001",
+      "type": "BSDF_DIFFUSE",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Mix Shader.002",
+      "type": "MIX_SHADER",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Bump",
+      "type": "BUMP",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Glossy BSDF.001",
+      "type": "BSDF_GLOSSY",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Image Texture.004",
+      "type": "TEX_IMAGE",
+      "image": "TexturesCom_Rails0026_1_S.jpg",
+      "uv": ""
+    },
+    {
+      "name": "Mapping.001",
+      "type": "MAPPING",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Texture Coordinate.001",
+      "type": "TEX_COORD",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Texture Coordinate.002",
+      "type": "TEX_COORD",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Material Output",
+      "type": "OUTPUT_MATERIAL",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Image Texture.005",
+      "type": "TEX_IMAGE",
+      "image": "sol-broken-mask.png",
+      "uv": ""
+    },
+    {
+      "name": "Image Texture.006",
+      "type": "TEX_IMAGE",
+      "image": "TexturesCom_ConcreteFloorsDamaged0040_1_M.jpg",
+      "uv": ""
+    },
+    {
+      "name": "Mix Shader.003",
+      "type": "MIX_SHADER",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Mix Shader.004",
+      "type": "MIX_SHADER",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Image Texture.007",
+      "type": "TEX_IMAGE",
+      "image": "TexturesCom_ConcreteFloorsDamaged0040_1_M_NRML.png",
+      "uv": ""
+    },
+    {
+      "name": "Mapping.002",
+      "type": "MAPPING",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Glossy BSDF.002",
+      "type": "BSDF_GLOSSY",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Image Texture.008",
+      "type": "TEX_IMAGE",
+      "image": "TexturesCom_ConcreteFloorsDamaged0040_1_M_SPEC.png",
+      "uv": ""
+    },
+    {
+      "name": "ColorRamp.001",
+      "type": "VALTORGB",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Diffuse BSDF.002",
+      "type": "BSDF_DIFFUSE",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Normal Map.001",
+      "type": "NORMAL_MAP",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Emission",
+      "type": "EMISSION",
+      "image": "",
+      "uv": ""
+    },
+    {
+      "name": "Image Texture.009",
+      "type": "TEX_IMAGE",
+      "image": "sol-bake",
+      "uv": ""
+    }
+  ]
+}

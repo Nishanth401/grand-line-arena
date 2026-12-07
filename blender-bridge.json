@@ -1,0 +1,53 @@
+{
+  "bridgeVersion": 1,
+  "updatedAt": "2026-12-06T19:07:40",
+  "exports": [
+    {
+      "character": "Luffy",
+      "clips": [
+        "Combo",
+        "Down",
+        "Finisher",
+        "Gatling",
+        "Guard",
+        "Heavy",
+        "Hit",
+        "Idle",
+        "Intro",
+        "Punch",
+        "Roar",
+        "Run",
+        "Special",
+        "Taunt",
+        "Victory"
+      ],
+      "exportedAt": "2026-12-06T19:04:42"
+    },
+    {
+      "character": "Kaido",
+      "clips": [
+        "Combo",
+        "Down",
+        "Finisher",
+        "Gatling",
+        "Guard",
+        "Heavy",
+        "Hit",
+        "Idle",
+        "Intro",
+        "Punch",
+        "Roar",
+        "Run",
+        "Special",
+        "Taunt",
+        "Victory"
+      ],
+      "exportedAt": "2026-12-06T19:07:39"
+    },
+    {
+      "character": "Warehouse",
+      "clips": [],
+      "exportedAt": "2026-12-06T19:07:40"
+    }
+  ]
+}

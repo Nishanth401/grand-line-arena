@@ -1,0 +1,1 @@
+PASS: combat rules, both rigged prefabs, all 30 combat clips (15 per fighter), ordered preset contact phases, preset arm motion, Luffy deforming leg motion, helper-foot synchronization, seamless loop, supplied warehouse floor and elevation.
