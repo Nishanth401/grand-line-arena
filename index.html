@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10111b">
+  <meta name="description" content="Play Grand Line Arena, a Luffy vs Kaido fan-made Windows fighting game.">
+  <title>Grand Line Arena — Luffy vs Kaido</title>
+  <style>
+    :root{color-scheme:dark;--ink:#f4f1eb;--muted:#aaa7b3;--gold:#ffd36b;--red:#f06055;--panel:#181923;--line:#ffffff1b}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,#392a42 0,#171720 44rem,#101118 75rem);color:var(--ink);font:16px/1.55 system-ui,Segoe UI,sans-serif;min-height:100vh}
+    a{color:inherit}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font-size:13px;letter-spacing:.14em;text-transform:uppercase}.brand{font-weight:850}.brand span{color:var(--gold)}.nav a{color:var(--muted);text-decoration:none}
+    .hero{padding:72px 0 50px;text-align:center}.eyebrow{font-size:12px;font-weight:800;color:var(--gold);letter-spacing:.24em;text-transform:uppercase}.hero h1{font-size:clamp(42px,9vw,92px);line-height:.95;letter-spacing:-.07em;margin:18px 0}.hero h1 span{color:var(--gold)}.subtitle{color:var(--muted);max-width:590px;margin:0 auto;font-size:18px}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:28px 0 12px}.button{border-radius:8px;padding:13px 20px;font-weight:800;text-decoration:none;background:var(--gold);color:#231b10;box-shadow:0 7px 30px #ffd36b30}.button.secondary{background:#ffffff0c;color:var(--ink);border:1px solid var(--line);box-shadow:none}.note{font-size:12px;color:var(--muted)}
+    .shots{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px auto 62px}.shots img{display:block;width:100%;border-radius:12px;border:1px solid var(--line);box-shadow:0 22px 70px #0008}.section{padding:32px 0 64px}.section h2{font-size:30px;letter-spacing:-.04em;margin:0 0 18px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card{background:linear-gradient(145deg,#ffffff0b,#ffffff04);border:1px solid var(--line);border-radius:12px;padding:17px}.card b{display:block;color:var(--gold);font-size:13px;letter-spacing:.08em}.card p{margin:7px 0 0;color:var(--muted);font-size:14px}.footer{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(max-width:680px){.hero{padding-top:54px}.shots{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.section{padding-bottom:42px}}@media(max-width:420px){.cards{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav"><div class="brand">GRAND LINE <span>ARENA</span></div><a href="https://github.com/Nishanth401/grand-line-arena">Game project ↗</a></header>
+  <main class="wrap">
+    <section class="hero"><div class="eyebrow">A fan-made arena fight</div><h1>LUFFY <span>VS</span><br>KAIDO</h1><p class="subtitle">Step into the warehouse arena. Dodge the Emperor’s attacks, build Haki, and land your signature finishers.</p><div class="actions"><a class="button" href="https://github.com/Nishanth401/grand-line-arena/releases/download/v0.1.0/GrandLineArena-Windows.zip">⬇ Download for Windows</a><a class="button secondary" href="https://github.com/Nishanth401/grand-line-arena">View source</a></div><div class="note">Windows 64-bit · ZIP, 78 MB · Extract and open Play.cmd</div></section>
+    <section class="shots" aria-label="Game screenshots"><img src="Screenshots/title.png" alt="Grand Line Arena title screen"><img src="Screenshots/battle.png" alt="Luffy fighting Kaido in the warehouse arena"></section>
+    <section class="section"><h2>Take the fight into your hands</h2><div class="cards"><article class="card"><b>MOVE</b><p>WASD or arrow keys. Movement is relative to the battle camera.</p></article><article class="card"><b>STRIKE</b><p>J for a punch combo. K for a heavy attack that uses stamina.</p></article><article class="card"><b>DODGE</b><p>Press Space to evade with a brief window of invulnerability.</p></article><article class="card"><b>GUARD</b><p>Hold Shift to block and reduce incoming damage.</p></article><article class="card"><b>JET CULVERIN</b><p>Press E after building 25 Haki. It recharges over time.</p></article><article class="card"><b>KING COBRA</b><p>Press Q when your Haki meter reaches 100.</p></article></div></section>
+  </main>
+  <footer class="wrap footer"><span>Unofficial fan prototype · Original characters and assets belong to their respective owners.</span><span>Built with Unity and Blender</span></footer>
+</body>
+</html>
